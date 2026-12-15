@@ -1,3 +1,31 @@
+# **LOST IS DISCONTINUED.**
+
+Lost has been discontinued. Do **NOT** continue using Lost.
+
+Multiple reasons, mainly lack of interest and its terrible security practices
+(literally running a GUI as root).
+
+## Migration
+
+A few have popped up ever since I made Lost. I can not recommend any, due to my
+lack of need for a hosts manager anymore. You could look up alternatives though.
+
+---
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+---
+
+<br>
+
+Original README below.
+
+---
+
 <p align="center"><img src="https://raw.githubusercontent.com/Butterroach/lost/refs/heads/master/logo.png" /></p>
 
 <h1 align="center"><a href="https://github.com/Butterroach/lost">Lost</a></h1>
